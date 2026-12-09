@@ -14,3 +14,4 @@ TO-DO List:
 12. [ ] Update this README.md and change To-Do list to internal file
 13. [ ] separate personal blog posts through another subsite?
 14. [ ] Change desktop table of contents to have bullets?
+15. [ ] Change site navigator to have X
