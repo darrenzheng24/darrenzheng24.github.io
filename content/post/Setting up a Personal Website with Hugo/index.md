@@ -39,7 +39,7 @@ It's important when selecting a theme to look at the config file; this will usua
 
 ## Implementing LaTeX support via KaTeX
 
-As a mathematician, LaTeX typesetting was a must for writing some future posts. Luckily, there are two major libraries that support math rendering (See MathJax and KaTeX). I ended up choosing KaTeX for no particular reason. Implementing this server-side was as simple as including a couple of lines of HTML and a custom render hook.
+As a mathematician, LaTeX typesetting was a must for writing some future posts. Luckily, there are two major libraries that support math rendering (See [MathJax](https://www.mathjax.org/) and [KaTeX](https://katex.org/)). I ended up choosing KaTeX for no particular reason. Implementing this server-side was as simple as including a couple of lines of HTML and a custom render hook.
 
 ```go{title = "layouts\_default\_markup\render-passthrough.html" verbatim = true}
 {{ $opts := dict "output" "htmlAndMathml" }}
